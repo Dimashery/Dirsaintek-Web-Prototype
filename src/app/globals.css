@@ -24,6 +24,21 @@
   --animate-liquid-out: liquid-out 0.35s var(--ease-liquid) both;
   --animate-fade-out: fade-out 0.35s ease both;
 
+  --animate-image-in: image-in 1.3s var(--ease-liquid) both;
+
+    @keyframes image-in {
+    from {
+      clip-path: inset(100% 0 0 0);
+      transform: scale(1.2);
+      filter: blur(10px);
+    }
+    to {
+      clip-path: inset(0 0 0 0);
+      transform: scale(1);
+      filter: blur(0);
+    }
+  }
+
     @keyframes liquid-out {
     from {
       opacity: 1;
