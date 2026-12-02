@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Warna dari desain */
+  --color-navy: #0f1f38;
+  --color-brand: #1b6b57;
+  --color-brand-dark: #14513f;
+  --color-mint: #3ddc9a;
+
+  /* Kurva gerak ala Apple */
+  --ease-liquid: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Nama animasi yang bisa dipakai sebagai class */
+  --animate-liquid-in: liquid-in 1s var(--ease-liquid) both;
+  --animate-slide-up: slide-up 1.1s var(--ease-liquid) both;
+  --animate-blob: blob 18s ease-in-out infinite;
+
+  @keyframes liquid-in {
+    from {
+      opacity: 0;
+      transform: translateY(24px) scale(0.97);
+      filter: blur(12px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+      filter: blur(0);
+    }
+  }
+
+  @keyframes slide-up {
+    from {
+      transform: translateY(110%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes blob {
+    0%,
+    100% {
+      border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+      transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+      border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+      transform: translate(40px, -30px) rotate(90deg);
+    }
+  }
+}
+
+body {
+  @apply bg-white font-sans text-slate-900 antialiased;
+}
