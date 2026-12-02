@@ -21,6 +21,31 @@
   --animate-bar-grow: bar-grow 1s var(--ease-liquid) both;
   --animate-fade-in: fade-in 0.5s ease both;
 
+  --animate-liquid-out: liquid-out 0.35s var(--ease-liquid) both;
+  --animate-fade-out: fade-out 0.35s ease both;
+
+    @keyframes liquid-out {
+    from {
+      opacity: 1;
+      transform: none;
+      filter: blur(0);
+    }
+    to {
+      opacity: 0;
+      transform: translateY(16px) scale(0.97);
+      filter: blur(10px);
+    }
+  }
+
+  @keyframes fade-out {
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
+  }
+
     @keyframes page-in {
     from {
       opacity: 0;

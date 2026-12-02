@@ -1,6 +1,7 @@
-import { LuDownload, LuPlus } from "react-icons/lu";
+import { LuDownload } from "react-icons/lu";
 import { Reveal } from "@/components/motion/Reveal";
 import { SlideText } from "@/components/motion/SlideText";
+import { CreateSubmissionButton } from "./CreateSubmissionButton";
 
 export function SubmissionsHeading() {
   return (
@@ -27,20 +28,7 @@ export function SubmissionsHeading() {
             Ekspor
           </button>
 
-          <button
-            type="button"
-            className="group relative flex h-11 items-center overflow-hidden rounded-xl bg-brand px-5 text-sm font-semibold text-white transition-transform duration-500 ease-liquid active:scale-[0.98]"
-          >
-            {/* Lingkaran yang membesar saat hover, sama seperti tombol login */}
-            <span
-              aria-hidden
-              className="absolute left-1/2 top-1/2 size-8 -translate-x-1/2 -translate-y-1/2 scale-0 rounded-full bg-brand-dark transition-transform duration-700 ease-liquid group-hover:scale-[8] motion-reduce:transition-none"
-            />
-            <span className="relative flex items-center gap-2">
-              <LuPlus aria-hidden />
-              Buat pengajuan
-            </span>
-          </button>
+          <CreateSubmissionButton />
         </div>
       </Reveal>
     </div>
