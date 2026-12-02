@@ -17,6 +17,39 @@
   --animate-slide-up: slide-up 1.1s var(--ease-liquid) both;
   --animate-blob: blob 18s ease-in-out infinite;
 
+  --animate-page-in: page-in 0.8s var(--ease-liquid) both;
+  --animate-bar-grow: bar-grow 1s var(--ease-liquid) both;
+  --animate-fade-in: fade-in 0.5s ease both;
+
+    @keyframes page-in {
+    from {
+      opacity: 0;
+      transform: translateX(48px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes bar-grow {
+    from {
+      transform: scaleY(0);
+    }
+    to {
+      transform: scaleY(1);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
   @keyframes liquid-in {
     from {
       opacity: 0;
