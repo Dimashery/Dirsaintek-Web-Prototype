@@ -1,5 +1,5 @@
 "use server";
-
+import { redirect } from "next/navigation";
 import { createHash, timingSafeEqual } from "node:crypto";
 import { headers } from "next/headers";
 import { loginSchema } from "@/lib/validations/auth";
@@ -80,5 +80,5 @@ export async function loginAction(
   }
 
   clearAttempts(ip);
-  return { status: "success" }; // session dibuat di tahap backend
+    redirect("/dashboard");
 }
